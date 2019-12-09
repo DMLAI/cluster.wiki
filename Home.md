@@ -5,6 +5,7 @@ Edit the .yaml file.
 
 Should look something like the one below. Download the most recent .yaml from the repo. You will need to change the highlighted portions to one of the following:
 
+<
 apiVersion: cluster.x-k8s.io/v1alpha2
 kind: Machine
 metadata:
@@ -26,3 +27,4 @@ spec:
     name: workload-cluster-1-controlplane-0
     namespace: default
   version: 1.16.2
+>
